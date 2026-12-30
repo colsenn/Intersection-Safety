@@ -1,0 +1,51 @@
+{
+  "xgboost": {
+    "params": {
+      "n_estimators": 324,
+      "max_depth": 2,
+      "learning_rate": 0.011987124791127107,
+      "subsample": 0.9069982922747105,
+      "colsample_bytree": 0.840100725851616,
+      "min_child_weight": 7.989290143379733,
+      "gamma": 0.6858826813656775,
+      "reg_lambda": 0.002889221052038092,
+      "reg_alpha": 0.02354220200394295,
+      "scale_pos_weight": 1.3463607243327016
+    },
+    "val_f1_dangerous": 0.5
+  },
+  "random_forest": {
+    "params": {
+      "n_estimators": 287,
+      "max_depth": 3,
+      "min_samples_leaf": 1,
+      "max_features": null
+    },
+    "val_f1_dangerous": 0.5
+  },
+  "extra_trees": {
+    "params": {
+      "n_estimators": 106,
+      "max_depth": 4,
+      "min_samples_leaf": 8,
+      "max_features": null
+    },
+    "val_f1_dangerous": 0.48484848484848486
+  },
+  "hist_gb": {
+    "params": {
+      "max_depth": 10,
+      "learning_rate": 0.023719278299036747,
+      "max_iter": 94,
+      "min_samples_leaf": 37,
+      "l2_regularization": 5.869442948030245
+    },
+    "val_f1_dangerous": 0.4883720930232558
+  },
+  "logreg": {
+    "params": {
+      "C": 0.24622282988041744
+    },
+    "val_f1_dangerous": 0.47337278106508873
+  }
+}

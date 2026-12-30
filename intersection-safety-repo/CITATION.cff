@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "Intersection safety risk score and priority ranking (Sacramento case study): code and derived data"
+authors:
+  - family-names: "[Surname]"
+    given-names: "[Given name]"
+version: "1.0.0"
+date-released: "[YYYY-MM-DD]"
+doi: "[DOI to be assigned by Zenodo]"
+repository-code: "[repository URL]"
+license: MIT

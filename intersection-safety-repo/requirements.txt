@@ -1,0 +1,13 @@
+# Versions used to produce the results in the manuscript (Python 3.10)
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+xgboost==3.2.0
+optuna==5.1.0
+shapely==2.1.2
+openpyxl==3.1.5
+matplotlib==3.10.9
+# Optional, only for the archival data-preparation scripts in src/prep/
+# ultralytics   (run_sign_detection.py)
+# requests      (id_gsv_api_downloader.py, coords_to_fips.py)

@@ -1,0 +1,206 @@
+[
+ {
+  "kept": "Int.042",
+  "merged": [
+   "Int.319"
+  ],
+  "name": "16TH ST_C ST",
+  "crashes": [
+   4,
+   0
+  ],
+  "merged_crashes": 4
+ },
+ {
+  "kept": "Int.203",
+  "merged": [
+   "Int.961"
+  ],
+  "name": "A ST_WATT AVE",
+  "crashes": [
+   0,
+   0
+  ],
+  "merged_crashes": 0
+ },
+ {
+  "kept": "Int.596",
+  "merged": [
+   "Int.239"
+  ],
+  "name": "HOWE AVE_ARDEN WAY",
+  "crashes": [
+   0,
+   1
+  ],
+  "merged_crashes": 1
+ },
+ {
+  "kept": "Int.350",
+  "merged": [
+   "Int.810"
+  ],
+  "name": "CONNECTICUT DR_RHODE ISLAND DR",
+  "crashes": [
+   0,
+   0
+  ],
+  "merged_crashes": 0
+ },
+ {
+  "kept": "Int.467",
+  "merged": [
+   "Int.468"
+  ],
+  "name": "FLORIN RD_CROMWELL WAY",
+  "crashes": [
+   1,
+   1
+  ],
+  "merged_crashes": 2
+ },
+ {
+  "kept": "Int.377",
+  "merged": [
+   "Int.976"
+  ],
+  "name": "DEWEY DR_WINDING WAY",
+  "crashes": [
+   0,
+   0
+  ],
+  "merged_crashes": 0
+ },
+ {
+  "kept": "Int.398",
+  "merged": [
+   "Int.409"
+  ],
+  "name": "EASTERN AVE_EL CAMINO AVE",
+  "crashes": [
+   0,
+   0
+  ],
+  "merged_crashes": 0
+ },
+ {
+  "kept": "Int.448",
+  "merged": [
+   "Int.686"
+  ],
+  "name": "FAIR OAKS BLVD_MARSHALL AVE",
+  "crashes": [
+   0,
+   0
+  ],
+  "merged_crashes": 0
+ },
+ {
+  "kept": "Int.507",
+  "merged": [
+   "Int.469"
+  ],
+  "name": "FRANKLIN BLVD_FLORIN RD",
+  "crashes": [
+   0,
+   2
+  ],
+  "merged_crashes": 2
+ },
+ {
+  "kept": "Int.534",
+  "merged": [
+   "Int.508"
+  ],
+  "name": "FRUITRIDGE RD_FRANKLIN BLVD",
+  "crashes": [
+   1,
+   4
+  ],
+  "merged_crashes": 5
+ },
+ {
+  "kept": "Int.566",
+  "merged": [
+   "Int.565"
+  ],
+  "name": "GRAND AVE_MARYSVILLE BLVD",
+  "crashes": [
+   1,
+   5
+  ],
+  "merged_crashes": 6
+ },
+ {
+  "kept": "Int.674",
+  "merged": [
+   "Int.890"
+  ],
+  "name": "MADISON AVE_SUNRISE BLVD",
+  "crashes": [
+   0,
+   0
+  ],
+  "merged_crashes": 0
+ },
+ {
+  "kept": "Int.680",
+  "merged": [
+   "Int.978"
+  ],
+  "name": "MANZANITA AVE_WINDING WAY",
+  "crashes": [
+   0,
+   0
+  ],
+  "merged_crashes": 0
+ },
+ {
+  "kept": "Int.740",
+  "merged": [
+   "Int.745"
+  ],
+  "name": "NORTH MARKET BLVD_NORTHGATE BLVD",
+  "crashes": [
+   0,
+   0
+  ],
+  "merged_crashes": 0
+ },
+ {
+  "kept": "Int.749",
+  "merged": [
+   "Int.750"
+  ],
+  "name": "NORTHGATE BLVD_ROSIN CT",
+  "crashes": [
+   1,
+   1
+  ],
+  "merged_crashes": 2
+ },
+ {
+  "kept": "Int.827",
+  "merged": [
+   "Int.828"
+  ],
+  "name": "RIO LINDA BLVD_SOUTH AVE",
+  "crashes": [
+   1,
+   1
+  ],
+  "merged_crashes": 2
+ },
+ {
+  "kept": "Int.922",
+  "merged": [
+   "Int.921"
+  ],
+  "name": "TRUXEL RD_TERALBA WAY",
+  "crashes": [
+   1,
+   3
+  ],
+  "merged_crashes": 4
+ }
+]
